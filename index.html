@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Construction &amp; Renovation Contractor Singapore | Monoform Construction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="icon" href="assets/img/favicon.png">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <script>
+      document.documentElement.classList.add('js')
+    </script>
+  </head>
+  <body>
+    <div id="progress"></div>
+    <nav class="navbar fixed-top">
+      <div class="container flex-nowrap"><a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img class="logo" src="assets/img/logo.png" alt="Monoform Construction Pte. Ltd."></a>
+        <ul class="n-list d-none d-lg-flex">
+          <li><a class="n-link active" href="index.html">Home</a></li>
+          <li><a class="n-link" href="about.html">About</a></li>
+          <li class="has-mega"><button type="button" class="n-link" id="svcBtn" aria-expanded="false" aria-controls="mega">Services <i class="bi bi-chevron-down"></i></button>
+            <div id="mega">
+              <div class="m-tabs"><button type="button" class="m-tab on" data-i="0" aria-expanded="true"><i class="bi bi-house-gear"></i><span>Complete Renovation</span><i class="bi bi-chevron-right ms-auto"></i></button><button type="button" class="m-tab" data-i="1" aria-expanded="false"><i class="bi bi-water"></i><span>Swimming Pool Services</span><i class="bi bi-chevron-right ms-auto"></i></button><button type="button" class="m-tab" data-i="2" aria-expanded="false"><i class="bi bi-paint-bucket"></i><span>Painting Services</span><i class="bi bi-chevron-right ms-auto"></i></button><button type="button" class="m-tab" data-i="3" aria-expanded="false"><i class="bi bi-droplet-half"></i><span>Waterproofing Services</span><i class="bi bi-chevron-right ms-auto"></i></button><button type="button" class="m-tab" data-i="4" aria-expanded="false"><i class="bi bi-lightning-charge"></i><span>Electrical Services</span><i class="bi bi-chevron-right ms-auto"></i></button><button type="button" class="m-tab" data-i="5" aria-expanded="false"><i class="bi bi-layers"></i><span>Epoxy Floor Services</span><i class="bi bi-chevron-right ms-auto"></i></button><button type="button" class="m-tab" data-i="6" aria-expanded="false"><i class="bi bi-grid-3x3-gap"></i><span>Tile, Parquet & Flooring Solutions</span><i class="bi bi-chevron-right ms-auto"></i></button><button type="button" class="m-tab" data-i="7" aria-expanded="false"><i class="bi bi-wrench-adjustable"></i><span>Plumbing Services</span><i class="bi bi-chevron-right ms-auto"></i></button><button type="button" class="m-tab" data-i="8" aria-expanded="false"><i class="bi bi-tools"></i><span>Handyman Services</span><i class="bi bi-chevron-right ms-auto"></i></button><a class="m-all" href="services.html">View all services <i class="bi bi-arrow-right"></i></a></div>
+              <div class="m-panes">
+                <div class="m-pane on" data-i="0">
+                  <h6>Renovation Services</h6>
+                  <div class="m-links"><a href="service-details.html?s=renovation#full">Complete Renovation Overview</a><a href="service-details.html?s=renovation#full">Full Home Renovation</a><a href="service-details.html?s=renovation#kitchen">Kitchen Renovation Singapore</a><a href="service-details.html?s=renovation#bathroom">Bathroom Renovation Singapore</a><a href="service-details.html?s=renovation#bedroom">Bedroom & Living Room Renovation</a><a href="service-details.html?s=renovation#hdb">HDB & Condominium Renovation</a><a href="service-details.html?s=renovation#full">Plastering</a><a href="service-details.html?s=renovation#full">Hacking</a><a href="service-details.html?s=renovation#bedroom">Partition & Ceiling</a></div>
+                </div>
+                <div class="m-pane" data-i="1">
+                  <h6>Pool Services</h6>
+                  <div class="m-links"><a href="service-details.html?s=pool#maintenance">Pool Contractor</a><a href="service-details.html?s=pool#leak">Emergency Pool Services</a><a href="service-details.html?s=pool#leak">Pool Repair</a><a href="service-details.html?s=pool#maintenance">Pool Maintenance</a><a href="service-details.html?s=pool#pump">Filter Repair</a><a href="service-details.html?s=pool#pump">Pump Repair</a><a href="service-details.html?s=pool#build">Pool Construction</a><a href="service-details.html?s=pool#build">Jacuzzi Installation</a><a href="service-details.html?s=pool#build">Water Feature Installation</a><a href="service-details.html?s=pool#build">Pond Filtration System</a></div>
+                </div>
+                <div class="m-pane" data-i="2">
+                  <h6>Painting Services</h6>
+                  <div class="m-links"><a href="service-details.html?s=painting#interior">Best House Painting</a><a href="service-details.html?s=painting#interior">Painting Contractor</a><a href="service-details.html?s=painting#office">Office Painting</a><a href="service-details.html?s=painting#landed">Landed Property Painting</a><a href="service-details.html?s=painting#office">Commercial Painting</a><a href="service-details.html?s=painting#hdb">HDB Painting</a></div>
+                </div>
+                <div class="m-pane" data-i="3">
+                  <h6>Waterproofing</h6>
+                  <div class="m-links"><a href="service-details.html?s=waterproofing#roof">Roof Waterproofing</a><a href="service-details.html?s=waterproofing#bathroom">Bathroom Waterproofing</a><a href="service-details.html?s=waterproofing#basement">Basement Waterproofing</a><a href="service-details.html?s=waterproofing#balcony">Balcony Waterproofing</a><a href="service-details.html?s=waterproofing#balcony">External Wall Waterproofing</a><a href="service-details.html?s=waterproofing#balcony">Rope Access</a><a href="service-details.html?s=waterproofing#tiled">Leakage & Seepage Repair</a></div>
+                </div>
+                <div class="m-pane" data-i="4">
+                  <h6>Electrical Services</h6>
+                  <div class="m-links"><a href="service-details.html?s=electrical#wiring">Electrical Wiring</a><a href="service-details.html?s=electrical#wiring">House Rewiring</a><a href="service-details.html?s=electrical#db">DB Box Services</a><a href="service-details.html?s=electrical#socket">Socket & Switch</a><a href="service-details.html?s=electrical#inspection">3-Phase Power</a><a href="service-details.html?s=electrical#inspection">Earthing & Grounding</a><a href="service-details.html?s=electrical#inspection">Electrical Inspection</a></div>
+                </div>
+                <div class="m-pane" data-i="5">
+                  <h6>Epoxy Flooring</h6>
+                  <div class="m-links"><a href="service-details.html?s=epoxy#home">Residential Epoxy</a><a href="service-details.html?s=epoxy#commercial">Commercial & Industrial</a><a href="service-details.html?s=epoxy#warehouse">Warehouse Flooring</a><a href="service-details.html?s=epoxy#garage">Garage Epoxy Coating</a><a href="service-details.html?s=epoxy#repair">Epoxy Repair & Refinishing</a></div>
+                </div>
+                <div class="m-pane" data-i="6">
+                  <h6>Tile & Flooring</h6>
+                  <div class="m-links"><a href="service-details.html?s=flooring#polish">Floor Polishing</a><a href="service-details.html?s=flooring#parquet">Parquet Floor Repair</a><a href="service-details.html?s=flooring#tiling">Tile Interior Design</a><a href="service-details.html?s=flooring#screed">Cement Screeding Services</a><a href="service-details.html?s=flooring#tiling">Floor & Wall Tile Installation</a><a href="service-details.html?s=flooring#screed">Waterproofing Services</a><a href="service-details.html?s=flooring#overlay">Floor & Wall Tile Overlay</a><a href="service-details.html?s=flooring#screed">Construct Wall Services</a></div>
+                </div>
+                <div class="m-pane" data-i="7">
+                  <h6>Plumbing Services</h6>
+                  <div class="m-links"><a href="service-details.html?s=plumbing#leak">Leak Detection & Repair</a><a href="service-details.html?s=plumbing#pipe">Pipe Installation</a><a href="service-details.html?s=plumbing#drain">Drain Cleaning</a><a href="service-details.html?s=plumbing#heater">Water Heater Installation</a><a href="service-details.html?s=plumbing#fixture">Fixture Installation</a></div>
+                </div>
+                <div class="m-pane" data-i="8">
+                  <h6>Handyman Services</h6>
+                  <div class="m-links"><a href="service-details.html?s=handyman#repairs">General Home Repairs</a><a href="service-details.html?s=handyman#install">Installation Services</a><a href="service-details.html?s=handyman#furniture">Furniture Assembly</a><a href="service-details.html?s=handyman#minor">Painting & Touch-Up</a><a href="service-details.html?s=handyman#minor">Minor Plumbing</a><a href="service-details.html?s=handyman#minor">Electrical Work</a></div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><a class="n-link" href="blog.html">Blog</a></li>
+          <li><a class="n-link" href="contact.html">Contact</a></li>
+          <li class="ink" aria-hidden="true"></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3"><span class="small muted d-none d-xl-inline"><i class="pulse"></i>24/7 Emergency</span><a class="btn btn-gold btn-sm d-none d-sm-inline-block" href="tel:+6590976921">Call Us</a><button class="burger d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#drawer" aria-label="Open menu"><i class="bi bi-list"></i></button></div>
+      </div>
+    </nav>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="drawer" aria-label="Menu">
+      <div class="offcanvas-header"><a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img class="logo" src="assets/img/logo.png" alt="Monoform Construction Pte. Ltd."></a><button class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+      <div class="offcanvas-body"><a class="d-main active" href="index.html"><i class="bi bi-house"></i>Home</a><a class="d-main" href="about.html"><i class="bi bi-info-circle"></i>About</a><button class="d-main collapsed" data-bs-toggle="collapse" data-bs-target="#drawerSvc"><i class="bi bi-grid"></i>Services<i class="bi bi-chevron-down ms-auto"></i></button>
+        <div class="collapse" id="drawerSvc"><a class="m-all" href="services.html">View all services <i class="bi bi-arrow-right"></i></a>
+          <div class="accordion accordion-flush">
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm0"><i class="bi bi-house-gear me-3"></i>Complete Renovation</button></h3>
+              <div id="dm0" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=renovation#full">Complete Renovation Overview</a><a href="service-details.html?s=renovation#full">Full Home Renovation</a><a href="service-details.html?s=renovation#kitchen">Kitchen Renovation Singapore</a><a href="service-details.html?s=renovation#bathroom">Bathroom Renovation Singapore</a><a href="service-details.html?s=renovation#bedroom">Bedroom & Living Room Renovation</a><a href="service-details.html?s=renovation#hdb">HDB & Condominium Renovation</a><a href="service-details.html?s=renovation#full">Plastering</a><a href="service-details.html?s=renovation#full">Hacking</a><a href="service-details.html?s=renovation#bedroom">Partition & Ceiling</a></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm1"><i class="bi bi-water me-3"></i>Swimming Pool Services</button></h3>
+              <div id="dm1" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=pool#maintenance">Pool Contractor</a><a href="service-details.html?s=pool#leak">Emergency Pool Services</a><a href="service-details.html?s=pool#leak">Pool Repair</a><a href="service-details.html?s=pool#maintenance">Pool Maintenance</a><a href="service-details.html?s=pool#pump">Filter Repair</a><a href="service-details.html?s=pool#pump">Pump Repair</a><a href="service-details.html?s=pool#build">Pool Construction</a><a href="service-details.html?s=pool#build">Jacuzzi Installation</a><a href="service-details.html?s=pool#build">Water Feature Installation</a><a href="service-details.html?s=pool#build">Pond Filtration System</a></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm2"><i class="bi bi-paint-bucket me-3"></i>Painting Services</button></h3>
+              <div id="dm2" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=painting#interior">Best House Painting</a><a href="service-details.html?s=painting#interior">Painting Contractor</a><a href="service-details.html?s=painting#office">Office Painting</a><a href="service-details.html?s=painting#landed">Landed Property Painting</a><a href="service-details.html?s=painting#office">Commercial Painting</a><a href="service-details.html?s=painting#hdb">HDB Painting</a></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm3"><i class="bi bi-droplet-half me-3"></i>Waterproofing Services</button></h3>
+              <div id="dm3" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=waterproofing#roof">Roof Waterproofing</a><a href="service-details.html?s=waterproofing#bathroom">Bathroom Waterproofing</a><a href="service-details.html?s=waterproofing#basement">Basement Waterproofing</a><a href="service-details.html?s=waterproofing#balcony">Balcony Waterproofing</a><a href="service-details.html?s=waterproofing#balcony">External Wall Waterproofing</a><a href="service-details.html?s=waterproofing#balcony">Rope Access</a><a href="service-details.html?s=waterproofing#tiled">Leakage & Seepage Repair</a></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm4"><i class="bi bi-lightning-charge me-3"></i>Electrical Services</button></h3>
+              <div id="dm4" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=electrical#wiring">Electrical Wiring</a><a href="service-details.html?s=electrical#wiring">House Rewiring</a><a href="service-details.html?s=electrical#db">DB Box Services</a><a href="service-details.html?s=electrical#socket">Socket & Switch</a><a href="service-details.html?s=electrical#inspection">3-Phase Power</a><a href="service-details.html?s=electrical#inspection">Earthing & Grounding</a><a href="service-details.html?s=electrical#inspection">Electrical Inspection</a></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm5"><i class="bi bi-layers me-3"></i>Epoxy Floor Services</button></h3>
+              <div id="dm5" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=epoxy#home">Residential Epoxy</a><a href="service-details.html?s=epoxy#commercial">Commercial & Industrial</a><a href="service-details.html?s=epoxy#warehouse">Warehouse Flooring</a><a href="service-details.html?s=epoxy#garage">Garage Epoxy Coating</a><a href="service-details.html?s=epoxy#repair">Epoxy Repair & Refinishing</a></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm6"><i class="bi bi-grid-3x3-gap me-3"></i>Tile, Parquet & Flooring Solutions</button></h3>
+              <div id="dm6" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=flooring#polish">Floor Polishing</a><a href="service-details.html?s=flooring#parquet">Parquet Floor Repair</a><a href="service-details.html?s=flooring#tiling">Tile Interior Design</a><a href="service-details.html?s=flooring#screed">Cement Screeding Services</a><a href="service-details.html?s=flooring#tiling">Floor & Wall Tile Installation</a><a href="service-details.html?s=flooring#screed">Waterproofing Services</a><a href="service-details.html?s=flooring#overlay">Floor & Wall Tile Overlay</a><a href="service-details.html?s=flooring#screed">Construct Wall Services</a></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm7"><i class="bi bi-wrench-adjustable me-3"></i>Plumbing Services</button></h3>
+              <div id="dm7" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=plumbing#leak">Leak Detection & Repair</a><a href="service-details.html?s=plumbing#pipe">Pipe Installation</a><a href="service-details.html?s=plumbing#drain">Drain Cleaning</a><a href="service-details.html?s=plumbing#heater">Water Heater Installation</a><a href="service-details.html?s=plumbing#fixture">Fixture Installation</a></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dm8"><i class="bi bi-tools me-3"></i>Handyman Services</button></h3>
+              <div id="dm8" class="accordion-collapse collapse" data-bs-parent="#drawerSvc">
+                <div class="accordion-body p-2"><a href="service-details.html?s=handyman#repairs">General Home Repairs</a><a href="service-details.html?s=handyman#install">Installation Services</a><a href="service-details.html?s=handyman#furniture">Furniture Assembly</a><a href="service-details.html?s=handyman#minor">Painting & Touch-Up</a><a href="service-details.html?s=handyman#minor">Minor Plumbing</a><a href="service-details.html?s=handyman#minor">Electrical Work</a></div>
+              </div>
+            </div>
+          </div>
+        </div><a class="d-main" href="blog.html"><i class="bi bi-journal-text"></i>Blog</a><a class="d-main" href="contact.html"><i class="bi bi-envelope"></i>Contact</a>
+      </div>
+      <div class="d-flex gap-2 p-3 border-top border-secondary-subtle"><a class="btn btn-gold flex-fill" href="tel:+6590976921"><i class="bi bi-telephone"></i> Call</a><a class="btn btn-success rounded-pill flex-fill" href="https://wa.me/6590976921" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp</a></div>
+    </div>
+    <main>
+      <header class="h-hero">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-lg-7">
+              <div class="kicker line">Monoform Construction</div>
+              <h1>Construction<br>&amp; Renovation<br>Contractor</h1>
+              <p class="lead-sm">Looking for a contractor in Singapore? Monoform Construction provides Swimming Pool, Electrical, Complete Renovation, Painting, Waterproofing, Epoxy Floor, Tile, Parquet &amp; Flooring, Plumbing and Handyman Services for HDB flats, condominiums, landed properties and commercial offices across Singapore.</p>
+              <div class="d-flex flex-wrap gap-2 mb-3"><span class="pill"><i class="bi bi-tag text-gold me-1"></i>Affordable Pricing</span><span class="pill"><i class="bi bi-patch-check text-gold me-1"></i>Written Quotation</span><span class="pill"><i class="bi bi-wrench text-gold me-1"></i>Expert Services</span><span class="pill"><i class="bi bi-lightning text-gold me-1"></i>Fast Response</span></div>
+              <div class="tagline">Monoform Construction Pte. Ltd. • UEN 202555896R</div>
+              <div class="d-flex flex-wrap gap-3 mb-4"><a class="btn btn-gold btn-lg" href="#contact"><i class="bi bi-envelope-fill me-2"></i>Get a FREE Quote</a><a class="btn btn-ghost btn-lg" href="tel:+6590976921"><i class="bi bi-telephone-fill me-2"></i>Call Us</a></div>
+              <div class="h-stats">
+                <div><b>9</b><span>Service categories</span></div>
+                <div><b>24/7</b><span>Emergency line</span></div>
+                <div><b>SG</b><span>Island-wide</span></div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="tilt">
+                <div id="heroSlides" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3500">
+                  <div class="carousel-indicators"><button type="button" data-bs-target="#heroSlides" data-bs-slide-to="0" aria-label="Photo 1" class="active"></button><button type="button" data-bs-target="#heroSlides" data-bs-slide-to="1" aria-label="Photo 2"></button><button type="button" data-bs-target="#heroSlides" data-bs-slide-to="2" aria-label="Photo 3"></button></div>
+                  <div class="carousel-inner">
+                    <div class="carousel-item active"><img src="assets/img/renov-team.jpg" alt="Team installing ceiling works"></div>
+                    <div class="carousel-item"><img src="assets/img/hero-pool.jpg" alt="Technician cleaning a rooftop pool"></div>
+                    <div class="carousel-item"><img src="assets/img/hero-team.jpg" alt="Team working on a home renovation"></div>
+                  </div>
+                </div>
+                <div class="float-chip"><i class="bi bi-shield-check"></i>
+                  <div><b>Registered Company</b><span>UEN 202555896R</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <section class="sec-b" id="services">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="kicker">Our Services</div>
+            <h2>Your Trusted Contractor in Singapore</h2>
+            <p>Fast, reliable and skilled: Swimming Pool Services, Electrical Services, Complete Renovation and more. Available island-wide, 24/7.</p>
+          </div>
+          <div class="tabs"><button type="button" class="pill active" data-svc="all">All</button><button type="button" class="pill" data-svc="home">Home</button><button type="button" class="pill" data-svc="pool">Pool</button><button type="button" class="pill" data-svc="water">Water & Leaks</button><button type="button" class="pill" data-svc="electric">Electrical</button><button type="button" class="pill" data-svc="floor">Flooring</button></div>
+          <div class="row g-4">
+            <div class="col-md-6 col-xl-4 s-item" data-cat="home">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/svc-renovation.jpg" alt="Complete Renovation" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Complete Renovation</h3>
+                <ul>
+                  <li>Full Home Renovation</li>
+                  <li>Plastering</li>
+                  <li>Hacking</li>
+                  <li>Partition & Ceiling</li>
+                  <li>Kitchen Renovation</li>
+                  <li class="x">Bathroom Renovation</li>
+                  <li class="x">HDB & Condo Renovation</li>
+                </ul><button type="button" class="see" aria-expanded="false">See More</button>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=renovation">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Complete%20Renovation"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 s-item" data-cat="pool">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/svc-pool.jpg" alt="Complete Swimming Pool Services" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Complete Swimming Pool Services</h3>
+                <ul>
+                  <li>Pool Repair</li>
+                  <li>Pool Contractor</li>
+                  <li>Emergency Pool Services</li>
+                  <li>Pool Maintenance</li>
+                  <li>Filter Repair</li>
+                  <li class="x">Pump Repair</li>
+                  <li class="x">Pool Construction</li>
+                </ul><button type="button" class="see" aria-expanded="false">See More</button>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=pool">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Complete%20Swimming%20Pool%20Services"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 s-item" data-cat="home">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/svc-painting.jpg" alt="Premium Painting Services" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Premium Painting Services</h3>
+                <ul>
+                  <li>Best House Painting Services</li>
+                  <li>HDB Painting</li>
+                  <li>Office Painting</li>
+                  <li>Landed Property Painting</li>
+                  <li>Commercial Painting</li>
+                </ul>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=painting">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Premium%20Painting%20Services"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 s-item" data-cat="water">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/svc-waterproof.jpg" alt="Professional Waterproofing Services" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Professional Waterproofing Services</h3>
+                <ul>
+                  <li>Roof Repair</li>
+                  <li>External Wall Waterproofing</li>
+                  <li>Basement Waterproofing</li>
+                  <li>Bathroom Waterproofing</li>
+                  <li>Roof Waterproofing</li>
+                  <li class="x">Balcony Waterproofing</li>
+                  <li class="x">Rope Access</li>
+                </ul><button type="button" class="see" aria-expanded="false">See More</button>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=waterproofing">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Professional%20Waterproofing%20Services"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 s-item" data-cat="electric">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/svc-electrical.jpg" alt="Professional Electrical Services" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Professional Electrical Services</h3>
+                <ul>
+                  <li>Electrical Wiring</li>
+                  <li>Electrical Troubleshooting</li>
+                  <li>Lighting Services</li>
+                  <li>House Rewiring</li>
+                  <li>DB Box Services</li>
+                </ul>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=electrical">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Professional%20Electrical%20Services"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 s-item" data-cat="floor">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/blog-epoxy.jpg" alt="Professional Epoxy Floor Services" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Professional Epoxy Floor Services</h3>
+                <ul>
+                  <li>Residential Epoxy Flooring</li>
+                  <li>Commercial Epoxy Flooring</li>
+                  <li>Industrial & Warehouse Flooring</li>
+                  <li>Garage Epoxy Coating</li>
+                  <li>Epoxy Floor Repair & Refinishing</li>
+                </ul>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=epoxy">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Professional%20Epoxy%20Floor%20Services"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 s-item" data-cat="floor">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/svc-tile.jpg" alt="Tile, Parquet & Flooring Solutions" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Tile, Parquet & Flooring Solutions</h3>
+                <ul>
+                  <li>Floor Polishing</li>
+                  <li>Parquet Floor Repair</li>
+                  <li>Tile Interior Design</li>
+                  <li>Cement Screeding Services</li>
+                  <li>Floor & Wall Tile Installation</li>
+                  <li class="x">Floor & Wall Tile Overlay</li>
+                  <li class="x">Construct Wall Services</li>
+                </ul><button type="button" class="see" aria-expanded="false">See More</button>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=flooring">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Tile%2C%20Parquet%20%26%20Flooring%20Solutions"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 s-item" data-cat="water">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/svc-plumbing.jpg" alt="Expert Plumbing Services" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Expert Plumbing Services</h3>
+                <ul>
+                  <li>Leak Detection & Repair</li>
+                  <li>Pipe Installation & Replacement</li>
+                  <li>Drain Cleaning & Unclogging</li>
+                  <li>Water Heater Installation & Repair</li>
+                  <li>Bathroom & Kitchen Fixture Installation</li>
+                </ul>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=plumbing">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Expert%20Plumbing%20Services"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 s-item" data-cat="home">
+              <article class="s-card">
+                <div class="s-img"><img src="assets/img/svc-handyman.jpg" alt="Handyman Services" loading="lazy"><span class="badge247">24/7 SERVICE</span><button type="button" class="qv"><i class="bi bi-eye"></i> Quick view</button></div>
+                <h3>Handyman Services</h3>
+                <ul>
+                  <li>General Home Repairs</li>
+                  <li>Installation Services</li>
+                  <li>Furniture Assembly</li>
+                  <li>Painting & Touch-Up Services</li>
+                  <li>Minor Plumbing</li>
+                  <li class="x">Electrical Work</li>
+                </ul><button type="button" class="see" aria-expanded="false">See More</button>
+                <div class="s-btns"><a class="btn btn-ghost btn-sm" href="service-details.html?s=handyman">Details <i class="bi bi-arrow-right"></i></a><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20am%20interested%20in%20Handyman%20Services"><i class="bi bi-whatsapp"></i> WhatsApp Us</a></div>
+              </article>
+            </div>
+          </div>
+          <div class="text-center mt-4"><a class="btn btn-gold" href="services.html">View All Services <i class="bi bi-arrow-right"></i></a></div>
+        </div>
+      </section>
+      <section class="sec-a">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-lg-5 reveal">
+              <div class="why-img"><img src="assets/img/why-worker.jpg" alt="Site engineer in a hard hat" loading="lazy"></div>
+            </div>
+            <div class="col-lg-7">
+              <div class="kicker line">Why choose us</div>
+              <h2>One <em>Contractor</em> for Every Project</h2>
+              <p class="muted">We deliver fast, reliable and skilled renovation and handyman services, from leaky pipes and epoxy flooring to full home makeovers.</p>
+              <div class="why reveal"><i class="bi bi-shield-check"></i>
+                <div><b>Registered Singapore Company</b><span>UEN 202555896R. Civil engineering general contractor.</span></div>
+              </div>
+              <div class="why reveal"><i class="bi bi-stopwatch"></i>
+                <div><b>Fast Response, Island-Wide</b><span>Available across Singapore with quick turnaround and no hidden after-hours surcharges.</span></div>
+              </div>
+              <div class="why reveal"><i class="bi bi-tools"></i>
+                <div><b>Multi-Service Renovation Experts</b><span>Plumbing, epoxy flooring, waterproofing, carpentry, hacking, partition, false ceiling, painting and full renovation.</span></div>
+              </div>
+              <div class="why reveal"><i class="bi bi-cash-coin"></i>
+                <div><b>Transparent, Upfront Pricing</b><span>Free quotation, no hidden costs and competitive rates.</span></div>
+              </div>
+              <div class="why reveal"><i class="bi bi-check2-square"></i>
+                <div><b>Safety-First Planning</b><span>We plan access, protection and permits before work starts.</span></div>
+              </div>
+              <div class="why reveal"><i class="bi bi-star"></i>
+                <div><b>Careful Handover</b><span>We check the completed work with you before closing the job.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-4 sec-a">
+        <div class="container">
+          <div class="emg reveal">
+            <div>
+              <h2><i class="bi bi-lightning-charge-fill"></i> 24/7 Emergency Services in Singapore</h2>
+              <p>Fast response, clear pricing and island-wide service.</p>
+            </div>
+            <div class="d-flex gap-2 flex-wrap"><a class="btn btn-gold" href="tel:+6590976921">Call Now</a><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/6590976921">WhatsApp Us</a></div>
+          </div>
+        </div>
+      </section>
+      <section class="sec-b">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="kicker">How it works</div>
+            <h2>Getting Professional Handyman Services is Easy</h2>
+            <p>From your first enquiry to project completion, a fast, transparent and hassle-free process.</p>
+          </div>
+          <div class="row g-4 steps">
+            <div class="col-sm-6 col-lg-3 reveal" style="transition-delay:0.0s">
+              <div class="stp">
+                <div class="ic"><i class="bi bi-telephone-fill"></i></div><small>STEP 1</small>
+                <h3>Contact Us</h3>
+                <p>Call, WhatsApp or submit the form anytime. Tell us about your project and location.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 reveal" style="transition-delay:0.12s">
+              <div class="stp">
+                <div class="ic"><i class="bi bi-file-earmark-text"></i></div><small>STEP 2</small>
+                <h3>Receive a Free Quote</h3>
+                <p>A clear, transparent quotation with no hidden costs before any work begins.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 reveal" style="transition-delay:0.24s">
+              <div class="stp">
+                <div class="ic"><i class="bi bi-calendar-check"></i></div><small>STEP 3</small>
+                <h3>Schedule Your Visit</h3>
+                <p>Choose a date and time. Our team arrives on time and prepared.</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 reveal" style="transition-delay:0.36s">
+              <div class="stp">
+                <div class="ic"><i class="bi bi-check-lg"></i></div><small>STEP 4</small>
+                <h3>Job Completed</h3>
+                <p>Completed safely and inspected to ensure your satisfaction.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sec-a">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="kicker">Emergency services</div>
+            <h2>What We're Ready to Fix <em>Anytime</em></h2>
+          </div>
+          <div class="fix">
+            <div><a class="fx reveal" href="?service=Plumbing#contact" data-name="Plumbing Services"><i class="bi bi-wrench-adjustable"></i><b>Plumbing Services</b><span>→</span></a><a class="fx reveal" href="?service=Electrical#contact" data-name="Electrical Services"><i class="bi bi-lightning-charge"></i><b>Electrical Services</b><span>→</span></a><a class="fx reveal" href="?service=Waterproofing#contact" data-name="Waterproofing Services"><i class="bi bi-droplet"></i><b>Waterproofing Services</b><span>→</span></a><a class="fx reveal" href="?service=Handyman#contact" data-name="Handyman Services"><i class="bi bi-hammer"></i><b>Handyman Services</b><span>→</span></a></div><a class="orb" href="tel:+6590976921"><b>24/7</b><span>EMERGENCY</span><small id="orbName">Island-wide response</small></a>
+            <div><a class="fx reveal" href="?service=Electric%20Gate#contact" data-name="Electric Gate Services"><i class="bi bi-door-closed"></i><b>Electric Gate Services</b><span>→</span></a><a class="fx reveal" href="?service=Partition%20%26%20Ceiling#contact" data-name="Partition & Ceiling"><i class="bi bi-bricks"></i><b>Partition & Ceiling</b><span>→</span></a><a class="fx reveal" href="service-details.html?s=renovation" data-name="Complete Renovation"><i class="bi bi-house-gear"></i><b>Complete Renovation</b><span>→</span></a><a class="fx reveal" href="?service=Hacking#contact" data-name="Hacking"><i class="bi bi-cone-striped"></i><b>Hacking</b><span>→</span></a></div>
+          </div>
+        </div>
+      </section>
+      <section class="sec-b" id="works">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="kicker">Watch</div>
+            <h2>Our Service <em>Videos</em></h2>
+            <p>Swipe through, filter by type, or switch to the grid view.</p>
+          </div>
+          <div class="d-flex flex-wrap justify-content-between gap-2 mb-3">
+            <div class="d-flex flex-wrap gap-2"><button type="button" class="pill active" data-vf="all">All</button><button type="button" class="pill" data-vf="pool">Pool</button><button type="button" class="pill" data-vf="water">Waterproofing</button><button type="button" class="pill" data-vf="home">Home</button></div>
+            <div class="view"><button type="button" class="pill active" data-view="slider"><i class="bi bi-distribute-horizontal"></i> Slider</button><button type="button" class="pill" data-view="grid"><i class="bi bi-grid-3x3-gap"></i> Grid</button></div>
+          </div>
+          <div class="slider v-slider" data-auto="4500"><button type="button" class="arw prev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+            <div class="rail r4"><button type="button" class="video" data-video="" data-cat="pool" data-title="Pool Maintenance & Cleaning" aria-label="Play: Pool Maintenance & Cleaning"><img src="assets/img/blog-leak.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i><span><b>Pool Maintenance & Cleaning</b><small>Watch video</small></span></button><button type="button" class="video" data-video="" data-cat="pool" data-title="Pool Waterproofing" aria-label="Play: Pool Waterproofing"><img src="assets/img/blog-wproof.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i><span><b>Pool Waterproofing</b><small>Watch video</small></span></button><button type="button" class="video" data-video="" data-cat="home" data-title="Ceiling & Carpentry Works" aria-label="Play: Ceiling & Carpentry Works"><img src="assets/img/renov-team.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i><span><b>Ceiling & Carpentry Works</b><small>Watch video</small></span></button><button type="button" class="video" data-video="" data-cat="home" data-title="Epoxy Floor Coating" aria-label="Play: Epoxy Floor Coating"><img src="assets/img/blog-epoxy.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i><span><b>Epoxy Floor Coating</b><small>Watch video</small></span></button><button type="button" class="video" data-video="" data-cat="water" data-title="Rooftop Waterproofing" aria-label="Play: Rooftop Waterproofing"><img src="assets/img/blog-rooftop.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i><span><b>Rooftop Waterproofing</b><small>Watch video</small></span></button><button type="button" class="video" data-video="" data-cat="water" data-title="Roof Repair" aria-label="Play: Roof Repair"><img src="assets/img/blog-roof.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i><span><b>Roof Repair</b><small>Watch video</small></span></button><button type="button" class="video" data-video="" data-cat="home" data-title="Home Painting" aria-label="Play: Home Painting"><img src="assets/img/blog-paint.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i><span><b>Home Painting</b><small>Watch video</small></span></button><button type="button" class="video" data-video="" data-cat="pool" data-title="Pool Pump Servicing" aria-label="Play: Pool Pump Servicing"><img src="assets/img/blog-pump.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i><span><b>Pool Pump Servicing</b><small>Watch video</small></span></button></div><button type="button" class="arw next" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+            <div class="dots"></div>
+          </div>
+        </div>
+      </section>
+      <div class="modal fade" id="vModal" tabindex="-1" aria-label="Video player">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content p-2"><button class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+            <div id="vBody" class="mt-2"></div>
+          </div>
+        </div>
+      </div>
+      <section class="sec-a">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="kicker">Gallery</div>
+            <h2>Our Service <em>Gallery</em></h2>
+            <p>Illustrative photos of the work we take on. Tap to enlarge.</p>
+          </div>
+          <div class="slider" data-auto="3500"><button type="button" class="arw prev" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+            <div class="rail r4"><button type="button" class="ph-card"><img src="assets/img/work-electrical.jpg" alt="Electrical Works" loading="lazy"><span><b>Electrical Works</b><small>Installation, rewiring & troubleshooting</small></span></button><button type="button" class="ph-card"><img src="assets/img/blog-epoxy.jpg" alt="Epoxy Floor" loading="lazy"><span><b>Epoxy Floor</b><small>Residential & commercial epoxy coating</small></span></button><button type="button" class="ph-card"><img src="assets/img/svc-tile.jpg" alt="Tile Installation" loading="lazy"><span><b>Tile Installation</b><small>Floor & wall tile design and installation</small></span></button><button type="button" class="ph-card"><img src="assets/img/svc-plumbing.jpg" alt="Plumbing Services" loading="lazy"><span><b>Plumbing Services</b><small>Leak repair, pipe installation & more</small></span></button><button type="button" class="ph-card"><img src="assets/img/blog-roof.jpg" alt="Roof Repair" loading="lazy"><span><b>Roof Repair</b><small>Tile and waterproofing repair</small></span></button><button type="button" class="ph-card"><img src="assets/img/blog-wproof.jpg" alt="Pool Services" loading="lazy"><span><b>Pool Services</b><small>Waterproofing and maintenance</small></span></button><button type="button" class="ph-card"><img src="assets/img/blog-drill.jpg" alt="Carpentry" loading="lazy"><span><b>Carpentry</b><small>Drilling and installation</small></span></button></div><button type="button" class="arw next" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+            <div class="dots"></div>
+          </div>
+        </div>
+      </section>
+      <div class="modal fade" id="quick" tabindex="-1" aria-label="Service quick view">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content"><img id="qImg" src="data:," alt="" class="w-100">
+            <div class="modal-body">
+              <h3 class="h4 text-gold" id="qTitle"></h3>
+              <ul class="checks" id="qList"></ul>
+            </div>
+            <div class="modal-footer"><button class="btn btn-ghost" data-bs-dismiss="modal">Close</button><a class="btn btn-ghost" id="qMore">Full details</a><a class="btn btn-wa" id="qWa" target="_blank" rel="noopener">WhatsApp Us</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="lightbox" tabindex="-1" aria-label="Photo viewer">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content p-2"><button class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button><img id="lbImg" class="w-100 rounded mt-2" src="data:," alt="">
+            <p id="lbCap" class="text-center text-gold my-2"></p>
+          </div>
+        </div>
+      </div>
+      <section class="alt" id="contact">
+        <div class="container">
+          <div class="text-center mb-5">
+            <div class="eyebrow">Free consultation</div>
+            <h2>Get Your Free <span class="text-gold">Consultation</span></h2>
+            <p class="muted">Ready to transform your space? Contact us today for a free consultation and transparent quote.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-5">
+              <div class="cardx mb-4 h-auto">
+                <h3 class="h5 text-gold">Business Hours</h3>
+                <div class="d-flex justify-content-between py-2"><span>Monday – Friday</span><b>7:00 AM – 10:00 PM</b></div>
+                <div class="d-flex justify-content-between py-2"><span>Saturday – Sunday</span><b>7:00 AM – 10:00 PM</b></div>
+                <div class="d-flex justify-content-between py-2"><span>Emergency Service</span><b class="text-gold">24/7 Available</b></div>
+              </div>
+              <div class="cardx h-auto">
+                <h3 class="h5 text-gold">Contact Information</h3>
+                <p>📞 <a href="tel:+6590976921">+65 9097 6921</a></p>
+                <p class="text-break">✉️ <a href="mailto:monofcsg@gmail.com">monofcsg@gmail.com</a></p>
+                <p class="mb-0">📍 5 Rowell Road, #02-02, Singapore 207963</p>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <form class="quote cardx" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6"><label class="form-label" for="n">Full Name *</label><input class="form-control" id="n" name="Name" required placeholder="John Doe" autocomplete="name">
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6"><label class="form-label" for="p">Phone Number *</label><input class="form-control" id="p" name="Phone" type="tel" required pattern="[+0-9 ]{8,16}" placeholder="+65 9XXX XXXX" autocomplete="tel">
+                    <div class="invalid-feedback">Enter at least 8 digits.</div>
+                  </div>
+                  <div class="col-12"><label class="form-label" for="e">Email Address *</label><input class="form-control" id="e" name="Email" type="email" required placeholder="john@example.com" autocomplete="email">
+                    <div class="invalid-feedback">Enter a valid email.</div>
+                  </div>
+                  <div class="col-12"><label class="form-label" for="m">Project Details *</label><textarea class="form-control" id="m" name="Details" rows="4" required placeholder="Tell us about your project requirements..."></textarea>
+                    <div class="invalid-feedback">Tell us a little about the job.</div>
+                  </div>
+                  <div class="col-12"><button class="btn btn-gold w-100">Send via WhatsApp</button>
+                    <div class="status small mt-2" role="status"></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sec-b">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="kicker">Our promise</div>
+            <h2>Our <em>Commitments</em></h2>
+          </div>
+          <div class="guar">
+            <div>
+              <div class="gr reveal"><i class="bi bi-hand-thumbs-up"></i><b>Careful workmanship</b></div>
+              <div class="gr reveal"><i class="bi bi-tags"></i><b>Clear pricing before work starts.</b></div>
+            </div>
+            <div class="seal"><i class="bi bi-award-fill"></i><b>M</b><span>COMMITMENT</span></div>
+            <div>
+              <div class="gr reveal"><i class="bi bi-headset"></i><b>Excellent customer support.</b></div>
+              <div class="gr reveal"><i class="bi bi-lightning-charge"></i><b>Fast and efficient services.</b></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sec-a">
+        <div class="container">
+          <div class="story reveal">
+            <p>Handling home repairs, renovations or pool services yourself can be risky, and unskilled contractors may lead to costly repairs. We balance professional workmanship and cost efficiency, keeping your HDB flat, condo, landed property and pool safe, functional and beautiful.</p>
+            <p>Our skilled handymen in Singapore deliver a wide range of services, including:</p>
+            <div class="more-box" id="moreBox">
+              <ul>
+                <li><b>Handyman Services & Minor Repairs</b> – general maintenance to urgent repair.</li>
+                <li><b>Plumbing & Plumbing Repair</b> – leaky faucets, water heaters and full plumbing systems.</li>
+                <li><b>Electrical Work</b> – repair, installations and safe electrical work for homes and businesses.</li>
+                <li><b>Painting Service</b> – interior and exterior painting, including walls, furniture and fixtures.</li>
+                <li><b>Door Repair & Installation</b> – sliding, wooden and security doors.</li>
+                <li><b>Furniture & Carpentry</b> – furniture assembly, TV consoles, dining chairs and custom carpentry.</li>
+                <li><b>Installation Service</b> – window repair, water heater and other installations.</li>
+                <li><b>Home Renovation</b> – HDB, condo, bathroom and kitchen renovation, space planning and full home projects.</li>
+                <li><b>Swimming Pool Services</b> – maintenance, repair, pump and filter repair, Jacuzzi, water feature and pond filtration.</li>
+                <li><b>Maintenance & Renovation Support</b> – renovation timelines, permits, costs and project management.</li>
+                <li><b>Interior Upgrades & Modern Living</b> – tailored solutions for HDB, resale flats and landed or condo units.</li>
+              </ul>
+              <p>We work with homeowners, HDB flats, landed property and condos, with quality workmanship and attention to detail.</p>
+            </div><button type="button" class="see" id="readMore" aria-expanded="false" aria-controls="moreBox">Read More</button>
+            <div class="d-flex flex-wrap gap-2 mt-3"><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/6590976921">WhatsApp Us</a><a class="btn btn-gold" href="#contact">Get a FREE Quote</a></div>
+          </div>
+        </div>
+      </section>
+      <section class="sec-b">
+        <div class="container" style="max-width:960px">
+          <div class="sec-head reveal">
+            <div class="kicker">Help</div>
+            <h2>Frequently Asked Questions</h2>
+          </div><input type="search" class="form-control mb-3" id="faqSearch" placeholder="Search questions..." aria-label="Search questions">
+          <div class="accordion" id="hf">
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf0">How long does a full renovation take?</button></h3>
+              <div id="hf0" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">Typically 8–12 weeks. Smaller HDB flats may take 6–8 weeks; larger condos or landed homes 12–20 weeks.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf1">How much will my renovation cost?</button></h3>
+              <div id="hf1" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">It depends on size and scope. Use our <a href="service-details.html?s=renovation#pricing">quote builder</a>.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf2">Do you provide warranties?</button></h3>
+              <div id="hf2" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">Any warranty terms are stated in your written quotation.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf3">Are you licensed and insured?</button></h3>
+              <div id="hf3" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">Monoform Construction Pte. Ltd. is registered in Singapore (UEN 202555896R). Ask us about the licences and insurance needed for your job.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf4">Do you handle swimming pool maintenance and repairs?</button></h3>
+              <div id="hf4" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">Yes, including maintenance, leak repair, pumps and filters.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf5">What does your waterproofing service include?</button></h3>
+              <div id="hf5" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">Roof, bathroom, basement, balcony and external wall waterproofing.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf6">Can you install epoxy flooring and how durable is it?</button></h3>
+              <div id="hf6" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">Yes, for homes, garages and warehouses. Durability depends on the coating system and use.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf7">Will electrical works comply with regulations?</button></h3>
+              <div id="hf7" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">Electrical work should follow Singapore regulations. Ask us who will carry out and certify your job.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#hf8">How do I schedule a consultation or get a quote?</button></h3>
+              <div id="hf8" class="accordion-collapse collapse" data-bs-parent="#hf">
+                <div class="accordion-body">Call, WhatsApp or send the form on this page.</div>
+              </div>
+            </div>
+          </div>
+          <p class="muted mt-3" id="faqNone" hidden>No matching question. WhatsApp us and ask.</p>
+        </div>
+      </section>
+      <section class="py-5">
+        <div class="container text-center">
+          <div class="eyebrow">Coverage</div>
+          <h2>Island-wide Service Across Singapore</h2>
+          <p class="muted">Choose your area to ask for a quote.</p>
+          <div class="d-flex flex-wrap gap-2 justify-content-center"><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Ang%20Mo%20Kio">Ang Mo Kio</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Bedok">Bedok</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Bishan">Bishan</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Bukit%20Batok">Bukit Batok</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Bukit%20Merah">Bukit Merah</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Bukit%20Timah">Bukit Timah</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Clementi">Clementi</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Geylang">Geylang</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Hougang">Hougang</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Jurong%20East">Jurong East</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Jurong%20West">Jurong West</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Kallang">Kallang</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Marine%20Parade">Marine Parade</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Novena">Novena</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Orchard">Orchard</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Pasir%20Ris">Pasir Ris</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Punggol">Punggol</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Queenstown">Queenstown</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Sengkang">Sengkang</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Serangoon">Serangoon</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Tampines">Tampines</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Toa%20Payoh">Toa Payoh</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Woodlands">Woodlands</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20Yishun">Yishun</a><a class="pill" target="_blank" rel="noopener" href="https://wa.me/6590976921?text=Hi%2C%20I%20need%20a%20quote%20in%20CBD">CBD</a></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-md-6 col-lg-4"><a class="foot-logo" href="index.html"><img src="assets/img/logo-full.png" alt="Monoform Construction Pte. Ltd."></a>
+            <p class="muted">Monoform Construction Pte. Ltd. provides construction, renovation and maintenance services for homes and businesses across Singapore.</p>
+            <div class="social"><a href="#" aria-label="Facebook" title="Facebook" data-soon><i class="bi bi-facebook"></i></a><a href="#" aria-label="YouTube" title="YouTube" data-soon><i class="bi bi-youtube"></i></a><a href="#" aria-label="LinkedIn" title="LinkedIn" data-soon><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Instagram" title="Instagram" data-soon><i class="bi bi-instagram"></i></a><a href="https://wa.me/6590976921" aria-label="WhatsApp" title="WhatsApp" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a></div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-2">
+            <h6>Quick Links</h6>
+            <ul class="f-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="#contact">Get a Free Quote</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h6>Our Services</h6>
+            <ul class="f-links">
+              <li><a href="service-details.html?s=renovation">Complete Renovation</a></li>
+              <li><a href="service-details.html?s=pool">Swimming Pool Services</a></li>
+              <li><a href="service-details.html?s=painting">Painting Services</a></li>
+              <li><a href="service-details.html?s=waterproofing">Waterproofing Services</a></li>
+              <li><a href="service-details.html?s=electrical">Electrical Services</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h6>More Services</h6>
+            <ul class="f-links">
+              <li><a href="service-details.html?s=epoxy">Epoxy Floor Services</a></li>
+              <li><a href="service-details.html?s=flooring">Tile, Parquet & Flooring Solutions</a></li>
+              <li><a href="service-details.html?s=plumbing">Plumbing Services</a></li>
+              <li><a href="service-details.html?s=handyman">Handyman Services</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr class="mt-5">
+        <p class="muted mb-0 text-center">© 2026 Monoform Construction Pte. Ltd. (UEN 202555896R). All rights reserved.</p>
+      </div>
+    </footer><a id="wa" class="fab" href="https://wa.me/6590976921" target="_blank" rel="noopener" aria-label="WhatsApp us"><i class="bi bi-whatsapp"></i></a><button id="top" class="fab" aria-label="Back to top">↑</button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
